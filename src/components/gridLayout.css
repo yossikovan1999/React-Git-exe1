@@ -1,21 +1,21 @@
-.grid{
-    display: grid;
-    grid-template-columns: repeat(10, 60px);
-    grid-template-rows: repeat(10, 60px);
-    width: fit-content;
-    border: 3px white solid;
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 60px);
+  grid-template-rows: repeat(10, 60px);
+  width: fit-content;
+  border: 3px white solid;
 }
 
-.grid-element{
-    background-color: #464b55;
-    border: 1px white solid;
-    cursor: pointer;
+.grid-element {
+  background-color: #464b55;
+  border: 1px white solid;
+  cursor: pointer;
 }
 
-.grid-element:hover{
-    background-color: aliceblue;
+.grid-element:hover {
+  background-color: aliceblue;
 }
 
-.revealed-grid-element{
-    background-color: aliceblue;
+.revealed-grid-element {
+  border: 1px white solid;
 }

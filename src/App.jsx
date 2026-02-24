@@ -18,7 +18,9 @@ function App() {
             </div>
         </header>
         <GridLayout setCounter={setCounter} setFound={setFound} />
-        <section>Clicks : {counter}</section>
+        <section >
+          <div className="counter-section">Clicks : {counter}</div>
+        </section>
       </main>
     </>
   );

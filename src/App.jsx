@@ -16,8 +16,9 @@ function App() {
             <div className="game-color">
 
             </div>
-        </header>
-        <GridLayout setCounter={setCounter} setFound={setFound} />
+        </header>       
+        {!found && <GridLayout setCounter={setCounter} setFound={setFound} />}
+        {found && <div className="Game-finished">You successfully found the color!</div>}
         <section >
           <div className="counter-section">Clicks : {counter}</div>
         </section>

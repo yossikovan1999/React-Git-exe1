@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import "./gridLayout.css"
 
 function GridLayout({setCounter}){
@@ -28,6 +28,11 @@ function GridLayout({setCounter}){
         return gridElements;
 
     }
+
+    useEffect(()=>{
+        const randomCol = Math.floor(Math.random() * 10);
+        
+    }, [])
 
     return(
         <section className="grid">

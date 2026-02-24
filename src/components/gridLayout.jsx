@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react"
 import "./gridLayout.css"
 
-function GridLayout({setCounter}){
+function GridLayout({setCounter, setFound}){
     
     const [clicked, setClicked] = useState([]);
+    const [secret, setSecret] = useState(null);
      
     function handleClick(row, col){        
+        
+        if(`${row}-${col}` === secret){
+            setFound(true);
+        }
+        
         setCounter((prev)=>prev + 1);
         setClicked((prev=>[...prev, `${row}-${col}`]));
     }
@@ -30,8 +36,10 @@ function GridLayout({setCounter}){
     }
 
     useEffect(()=>{
-        const randomCol = Math.floor(Math.random() * 10);
-        const randomRow = Math.floor(Math.random() * 10);
+        const row = Math.floor(Math.random() * 10);
+        const col = Math.floor(Math.random() * 10);
+
+        setSecret(`${row}-${col}`);
     }, [])
 
     return(

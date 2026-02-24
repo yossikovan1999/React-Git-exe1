@@ -11,7 +11,7 @@ function App() {
       <main>
         <header className="game-header">
             <h1>
-              Fnd the <span>Secret Color!</span>
+              Fnd the <span className="secret-color-header-text">Secret Color!</span>
             </h1>
             <div className="game-color">
 

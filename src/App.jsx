@@ -9,11 +9,13 @@ function App() {
   return (
     <>
       <main>
-        <header>
+        <header className="game-header">
             <h1>
               Fnd the <span>Secret Color!</span>
             </h1>
-       
+            <div className="game-color">
+
+            </div>
         </header>
         <GridLayout setCounter={setCounter} setFound={setFound} />
         <section>Clicks : {counter}</section>

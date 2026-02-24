@@ -11,7 +11,7 @@ function App() {
       <main className="main-page">
         <header className="game-header">
             <h1>
-              Welcom to !the game! Find the <span className="secret-color-header-text">Secret Color</span>
+              Welcome to the game. Find the :  <span className="secret-color-header-text">Secret Color</span>
             </h1>
             <div className="game-color">
 

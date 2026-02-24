@@ -12,6 +12,10 @@
     cursor: pointer;
 }
 
+.grid-element:hover{
+    background-color: aliceblue;
+}
+
 .revealed-element{
     
 }

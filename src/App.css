@@ -3,6 +3,13 @@
   margin: 0 auto;
 }
 
+.main-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
 
 .game-header{
   display: flex;
@@ -26,3 +33,4 @@ header h1{
   font-size: 3rem;
   color: #e16564;
 }
+

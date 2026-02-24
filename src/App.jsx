@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      <main>
+      <main className="main-page">
         <header className="game-header">
             <h1>
               Fnd the <span className="secret-color-header-text">Secret Color!</span>

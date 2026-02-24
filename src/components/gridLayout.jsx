@@ -1,18 +1,32 @@
+import { useState } from "react"
 import "./gridLayout.css"
 
-function GridLayout(){
+function GridLayout({setCounter}){
+    
+    const [clicked, setClicked] = useState([]);
+     
+    function handleClick(row, col){        
+        setCounter((prev)=>prev + 1);
+        setClicked((prev=>[...prev, `${row}-${col}`]));
+    }
 
     function createGrid(){
         
         const gridElements = []
 
-        for(let i = 0; i < 10; i++){
-            for(let j = 0; j<10; j++){
-                gridElements.push(<div className="grid-element"></div>)
+        for(let row = 0; row < 10; row++){
+            for(let col = 0; col<10; col++){
+                
+                if(clicked.includes(`${row}-${col}`)){
+                    gridElements.push(<div className="revealed-grid-element"></div>)
+                }else{
+                    gridElements.push(<div onClick={()=>handleClick(row, col)} className="grid-element"></div>)
+                }
             }
         }
 
-        return gridElements
+        return gridElements;
+
     }
 
     return(

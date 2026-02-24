@@ -31,7 +31,7 @@ function GridLayout({setCounter}){
 
     useEffect(()=>{
         const randomCol = Math.floor(Math.random() * 10);
-        
+        const randomRow = Math.floor(Math.random() * 10);
     }, [])
 
     return(

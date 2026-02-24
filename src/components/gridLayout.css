@@ -1,0 +1,17 @@
+.grid{
+    display: grid;
+    grid-template-columns: repeat(10, 60px);
+    grid-template-rows: repeat(10, 60px);
+    width: fit-content;
+    border: 3px white solid;
+}
+
+.grid-element{
+    background-color: #464b55;
+    border: 1px white solid;
+    cursor: pointer;
+}
+
+.revealed-element{
+    
+}
